@@ -24,15 +24,43 @@
     <link rel="stylesheet" type="text/css" href="css/plugin/normalize.min.css" />
     <link rel="stylesheet" type="text/css" href="css/common/HeaderFooter.css" />
     <link rel="stylesheet" href="css/home.css">
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w, d, s, l, i)
+        {
+            w[l] = w[l] || [];
+            w[l].push(
+            {
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5LLQXL');
+    </script>
+<!-- End Google Tag Manager -->
+ 
 </head>
 
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5LLQXL"
+        height="0" width="0" style="display:none;visibility:hidden" sandbox></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <!-- Header -->
     <header id="header">
         <div class="container clearfix">
             <button type="button" id="toggle" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="main-navigation"><span></span></button>
             <div class="head_logo">
-                <a class="ef_tracking esunlogo" href="https://www.esunbank.com/zh-tw/personal" target="_blank"><img src="img/HeaderFooter/logo-esun.webp" fetchpriority="high" class="img-responsive" alt="玉山銀行"></a>
+                <a class="ef_tracking esunlogo" href="https://www.esunfhc.com/zh-tw" target="_blank" rel="noopener"><img src="img/HeaderFooter/logo-esun.webp" fetchpriority="high" class="img-responsive" alt="玉山銀行"></a>
             </div>
             <nav class="main-nav" id="main-navigation" aria-label="主要導覽">
                 <ul class="anchor">
@@ -86,7 +114,7 @@
                         </ul>
                     </li>
                     <li><a class="ef_tracking nav-direct-link" href="faq.html">FAQ</a></li>
-                    <li><a class="ef_tracking btn_join" href="#">立即應徵</a></li>
+                    <li><a class="ef_tracking btn_join" href="https://recruit.esunbank.com.tw/Recruit/Login" target="_blank" rel="noopener">立即應徵</a></li>
                 </ul>
                 
             </nav>
@@ -315,7 +343,7 @@
         <!-- 07 應徵邀請-->
         <section class="apply-section" id="apply" aria-labelledby="apply-title">
             <div class="home-container apply-content">
-                <h2 id="apply-title">來玉山~ <span class="apply-title-second-line">你會有更精彩的未來</span></h2><a class="home-button apply-button" data-apply-link href="#">立即應徵</a>
+                <h2 id="apply-title">來玉山~ <span class="apply-title-second-line">你會有更精彩的未來</span></h2><a class="home-button apply-button" data-apply-link href="https://recruit.esunbank.com.tw/Recruit/Login" target="_blank" rel="noopener">立即應徵</a>
             </div>
         </section>
     </main>
